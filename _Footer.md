@@ -1,1 +1,1 @@
-SAP TechEd 2020 — Session AD264
+SAP TechEd 2020 — [Session 2020](https://github.com/SAP-samples/teched2022-AD264)
