@@ -1,1 +1,1 @@
-SAP TechEd 2020 — [Session 2020](https://github.com/SAP-samples/teched2022-AD264)
+[SAP TechEd 2020](https://go3.events.sap.com/sapteched/hybrid/2022/reg/flow/sap/saptech2022/virtualdashboard/page/overview) – [Hands-On Workshops](https://go3.events.sap.com/sapteched/hybrid/2022/reg/flow/sap/saptech2022/sapteched2022catalog/page/catalog?tab.day=20221115&search.sessiontype=1660156746655001zd8v) – [Session AD264](https://go3.events.sap.com/sapteched/hybrid/2022/reg/flow/sap/saptech2022/sapteched2022catalog/page/catalog/session/1661198449398001XLB7)
