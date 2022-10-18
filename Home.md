@@ -4,14 +4,19 @@ Welcome to the **AD264** Hands-On Workshop session at TechEd 2022.
 
 ## Overview
 
-In this workshop we'll use [*SAP Cloud Application Programming Model*](https://cap.cloud.sap/docs/) (abbreviated as CAP hereinafter) and [*SAP Business Application Studio*](https://www.sapstore.com/solutions/45318/SAP-Business-Application-Studio---the-evolution-of-SAP-Web-IDE) (abbreviated as BAS) in a step-by-step hands-on walkthrough as [outlined below](#outline).
+In this workshop you'll learn how to verticalize and customize 
+SaaS applications using intrinsic extensibility capabilities of 
+[SAP Cloud Application Programming Model](https://cap.cloud.sap). 
+We'll offer feature-toggled verticalizations as a SaaS provider, 
+see how to create and share prebuilt extension packages as SAP partners, 
+which customers can reuse to compose tailored solutions.
 
-In summary we'll touch all the range of [extensibility features offered by CAP](https://cap.cloud.sap/docs/guides/extensibility/), and as depicted in this illustration:
+In summary we'll cover all the range of [extensibility features offered by CAP](https://cap.cloud.sap/docs/guides/extensibility/), and as depicted in this illustration:
 
 ![](https://cap.cloud.sap/docs/03-Cookbook/77-Extensibility/assets/extensibility.drawio.svg) 
 
 
-## Outline 
+## Exercises
 
 - [Getting Started](https://github.com/SAP-samples/teched2022-AD264/wiki/0.-Getting-Started)
 - [Exercise 1 - Building a CAP-based application (quick recap)](https://github.com/SAP-samples/teched2022-AD264/wiki/1.-Build-a-CAP-Application)
