@@ -1,19 +1,25 @@
 # Verticalization, Customization, and Composition with CAP
 
-Welcome to the **AD264** Hands-On Workshop session at TechEd 2022. 
+Welcome to the **AD264** Hands-On Workshop session at TechEd 2022.
 
 ## Overview
 
-In this workshop you'll learn how to verticalize and customize 
-SaaS applications using intrinsic extensibility capabilities of 
-[SAP Cloud Application Programming Model](https://cap.cloud.sap). 
-We'll offer feature-toggled verticalizations as a SaaS provider, 
-see how to create and share prebuilt extension packages as SAP partners, 
+In this workshop you'll learn how to verticalize and customize
+SaaS applications using intrinsic extensibility capabilities of
+[SAP Cloud Application Programming Model](https://cap.cloud.sap).
+We'll offer feature-toggled verticalizations as a SaaS provider,
+see how to create and share prebuilt extension packages as SAP partners,
 which customers can reuse to compose tailored solutions.
 
 In summary we'll cover all the range of [extensibility features offered by CAP](https://cap.cloud.sap/docs/guides/extensibility/), and as depicted in this illustration:
 
-![](https://cap.cloud.sap/docs/03-Cookbook/77-Extensibility/assets/extensibility.drawio.svg) 
+![](https://cap.cloud.sap/docs/03-Cookbook/77-Extensibility/assets/extensibility.drawio.svg)
+
+## Requirements
+
+To follow the exercises in this repository, you need to have
+- Either a subscription for  SAP Business Application Studio, or a local VS Code installation
+- A browser, preferably Google Chrome
 
 
 ## Exercises
@@ -31,10 +37,10 @@ In summary we'll cover all the range of [extensibility features offered by CAP](
 
 When doing the exercises, we'll also benefit from these key design principles and value propositions of CAP:
 
-- **Accelerated Development** at **Minimized Costs** through CAP's principles of 
+- **Accelerated Development** at **Minimized Costs** through CAP's principles of
 - **Grow-as-you-go** and **Convention over Configuration**.
-- **Focus on Domain**, e.g. when capturing domain models. 
+- **Focus on Domain**, e.g. when capturing domain models.
 - **Proven Best Practices**, served out of the box.
 - **Intrinsic Extensibility**, used for **Verticalization** and **Customization**.
 
-[Visit the _About CAP_ page in the capire docs for details.](https://cap.cloud.sap/docs/about) 
+[Visit the _About CAP_ page in the capire docs for details.](https://cap.cloud.sap/docs/about)
