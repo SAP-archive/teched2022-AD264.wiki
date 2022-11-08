@@ -1,15 +1,15 @@
 # Notes + TODOs
 
-- [ ] CDS Editor syntax highlights needs 2b fixed 
+- [x] CDS Editor syntax highlights needs 2b fixed 
 - [ ] Fiori app bauen → app/fiori.html, webapp, ...
-- [ ] Funktioniert das alles in BAS? → insbesondere... 
-  - [ ] das clonen 
-  - [ ] das arbeiten workspaces
-  - [ ] das öffnen mehrerer Terminals
+- [x] Funktioniert das alles in BAS? → insbesondere... 
+  - [x] das clonen 
+  - [x] das arbeiten workspaces
+  - [x] das öffnen mehrerer Terminals
 - [ ] Einfacher Extensions Guide als Vue.js app? 
   - [ ] embedded in FLP?
 - [ ] Wäre gut wenn wir `cds extend` hätten?
-- [ ] `cds push` -> bad error message:
+- [x] `cds push` -> bad error message:
     ```js
     [ERROR] ENOENT: no such file or directory, open '/Users/daniel/cap/demos/incidents-allin1/ext-solar/gen/extension.tgz'
         at Object.openSync (node:fs:599:3)
