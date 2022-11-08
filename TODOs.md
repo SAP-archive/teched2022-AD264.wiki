@@ -9,7 +9,7 @@
 - [ ] Einfacher Extensions Guide als Vue.js app? 
   - [ ] embedded in FLP?
 - [ ] Wäre gut wenn wir `cds extend` hätten?
-- [x] `cds push` -> bad error message:
+- [ ] `cds push` -> bad error message:
     ```js
     [ERROR] ENOENT: no such file or directory, open '/Users/daniel/cap/demos/incidents-allin1/ext-solar/gen/extension.tgz'
         at Object.openSync (node:fs:599:3)
@@ -20,4 +20,4 @@
     ```
 - [ ] `cds push` -> call `cds build` automatically 
 - [ ] `cds push ... --to <marketplace>` -> if we had one
-- [ ] `cds push <archive> --to ...` -> required for reuse
+- [x] `cds push <archive> --to ...` -> required for reuse
