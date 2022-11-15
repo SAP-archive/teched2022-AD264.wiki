@@ -11,6 +11,15 @@ We'll offer feature-toggled verticalizations as a SaaS provider,
 see how to create and share prebuilt extension packages as SAP partners,
 which customers can reuse to compose tailored solutions.
 
+## Sample Tasks
+
+We will illustrate this by walking through the following use cases:
+
+* **SAP** builds an **incidents management** app, served as a **SaaS** solution, subscribed by three customers: 1, 2, 3.
+* **Customer 1** vends solar panels and wants specific system details to be entered when opening incidents, so extend incidents objects by respective fields
+* **Customer 1** decides to **share** what they did as a **pre-built** verticalization package for **reuse** by other vendors in the solar panel industry
+* **SAP** decides to offer that very same extension as a standard toggled feature of the incidents app, enabled or disabled on demand.
+
 In summary we'll cover all the range of [extensibility features offered by CAP](https://cap.cloud.sap/docs/guides/extensibility/), and as depicted in this illustration:
 
 ![](https://cap.cloud.sap/docs/03-Cookbook/77-Extensibility/assets/extensibility.drawio.svg)
@@ -18,7 +27,7 @@ In summary we'll cover all the range of [extensibility features offered by CAP](
 ## Requirements
 
 To follow the exercises in this repository, you need to have
-- Either a subscription for  SAP Business Application Studio, or a local VS Code installation
+- Access to SAP Business Application Studio, or a local VS Code installation
 - A browser, preferably Google Chrome
 
 
